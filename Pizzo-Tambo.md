@@ -1,0 +1,1 @@
+http://www.paesidivaltellina.it/pizzotambo/index.htm
