@@ -1,3 +1,6 @@
-Laghi gemelli - 800m dislivello - 2h auto http://geoportale.caibergamo.it/it/sentiero/211
-come arrivare: https://bit.ly/2OBiWbq 
-http://geoportale.caibergamo.it/it/sentiero/211
+|               | -- |
+|:--------------|:--|
+|**Descrizione**| [Sentiero 211: Carona - Rifugio Laghi Gemelli](http://geoportale.caibergamo.it/it/sentiero/211) |
+|**Dislivello** | ~800m |
+|**Difficoltà** | E |
+|**Partenza**   | [Carona](https://tinyurl.com/y77weath) |
