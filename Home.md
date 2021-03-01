@@ -31,6 +31,7 @@
 | [Valsesia](Valsesia) | [Pizzo Tracciora](Pizzo-Tracciora) | ? | ? | :black_square_button: | :mountain: | 
 | [Sempione](Sempione) | [Irgilihorn](Irgilihorn) | ? | ? | :black_square_button: | :mountain: | 
 | [Biellese](Biellese) | [Rifugio Rivetti](Rifugio-Rivetti) | ? | ? | :black_square_button: | :mountain: | 
+| [Val Formazza](Val-Formazza) | [Laghi di Boden](Laghi-di-Boden) | ? | ? | :black_square_button: | :mountain: | 
 
 ### Liguria
 
