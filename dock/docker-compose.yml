@@ -1,0 +1,17 @@
+version: "3.5"
+
+services:
+  deagol:
+    image: andou1984/deagol
+    volumes:
+      - ../:/wiki
+      - ~/.gitconfig:/etc/gitconfig
+    container_name: pickatrekdeagol
+    ports:
+      - 4567:80
+    networks:
+      - pickatrekdeagol-network
+
+networks:
+  pickatrekdeagol-network:
+    driver: bridge
