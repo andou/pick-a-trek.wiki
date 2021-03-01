@@ -1,5 +1,3 @@
-## Pick a Trek
-
 ### Lombardia
 
 #### Zona [Valmalenco](Valmalenco)
