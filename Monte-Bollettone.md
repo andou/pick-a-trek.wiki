@@ -1,0 +1,1 @@
+monte bolettone con partenza da albese: https://it.wikiloc.com/percorsi-escursionismo/monti-boletto-dosmat-e-bolettone-da-albese-49778310
