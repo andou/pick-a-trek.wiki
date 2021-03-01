@@ -32,6 +32,9 @@
 | [Sempione](Sempione) | [Irgilihorn](Irgilihorn) | ? | ? | :black_square_button: | :mountain: | 
 | [Biellese](Biellese) | [Rifugio Rivetti](Rifugio-Rivetti) | ? | ? | :black_square_button: | :mountain: | 
 | [Val Formazza](Val-Formazza) | [Laghi di Boden](Laghi-di-Boden) | ? | ? | :black_square_button: | :mountain: | 
+| [Canavese](Canavese) | [Monte Lion da Fondo](Monte-Lion-da-Fondo) | ? | ? | :ballot_box_with_check: | :mountain: | 
+| [Canavese](Canavese) | [Cima Mares da Alpette](Cima-Mares-da-Alpette) | ? | ? | :black_square_button: | :mountain: | 
+| [Canavese](Canavese) | [La Cialma da Locanan](La-Cialma-da-Locana) | ? | ? | :black_square_button: | :mountain: | 
 
 ### Liguria
 
