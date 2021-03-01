@@ -30,7 +30,7 @@
 | [Monte Bollettone](Monte-Bollettone) | ? | ? | :black_square_button: | :mountain: | 
 | [Cornizzolo](Cornizzolo) | ? | ? | :black_square_button: | :mountain: | 
 | [Monte Barzaghino](Monte-Barzaghino) | ? | ? | :black_square_button: | :mountain: | 
-
+| [Rifugio Venini](Rifugio-Venini) | ? | ? | :black_square_button: | :mountain: | 
 
 #### Zona [Bergamasca](Bergamasca)
 
@@ -40,7 +40,7 @@
 | [Laghi Gemelli](Laghi-Gemelli) | ? | ? | :black_square_button: | :mountain: | 
 | [Zucco di Valmana](Zucco-di-Valmana) | ? | ? | :black_square_button: | :mountain: | 
 | [Albergo Pequeno](Albergo-Pequeno) | ? | ? | :black_square_button: | :snowflake: | 
-
+| [Da Schilpario a Campelli](Da-Schilpario-a-Campelli) | ? | ? | :black_square_button: | :snowflake: | 
 
 ***
 
