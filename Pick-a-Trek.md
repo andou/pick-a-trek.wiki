@@ -37,7 +37,7 @@
 | Escursione | Dislivello | CAT |Fatto|Tipologia|
 |:---------- |:----------:|:---:|:---:|:------- | 
 | [Rifugio Parafulmen](Rifugio-Parafulmen) | ? | ? | :black_square_button: | :mountain: :snowflake: | 
-| [Laghi Gemelli](Laghi-Gemelli) | ? | ? | :black_square_button: | :mountain: | 
+| [Laghi Gemelli](Laghi-Gemelli) | ~800m | E | :black_square_button: | :mountain: | 
 | [Zucco di Valmana](Zucco-di-Valmana) | ? | ? | :black_square_button: | :mountain: | 
 | [Albergo Pequeno](Albergo-Pequeno) | ? | ? | :black_square_button: | :snowflake: | 
 | [Da Schilpario a Campelli](Da-Schilpario-a-Campelli) | ? | ? | :black_square_button: | :snowflake: | 
