@@ -18,7 +18,6 @@
 
 #### Zona [Lecco](Lecco)
 
-
 | Escursione | Dislivello | CAT |Fatto|Tipologia|
 |:---------- |:----------:|:---:|:---:|:------- | 
 | [Monte Barro](Monte-Barro) | ? | ? | :black_square_button: | :mountain: | 
@@ -34,6 +33,17 @@
 | [Cornizzolo](Cornizzolo) | ? | ? | :black_square_button: | :mountain: | 
 | [Monte Barzaghino](Monte-Barzaghino) | ? | ? | :black_square_button: | :mountain: | 
 
+
+#### Zona [Bergamasca](Bergamasca)
+
+| Escursione | Dislivello | CAT |Fatto|Tipologia|
+|:---------- |:----------:|:---:|:---:|:------- | 
+| [Rifugio Parafulmen](Rifugio-Parafulmen) | ? | ? | :black_square_button: | :mountain: :snowflake: | 
+| [Laghi Gemelli](Laghi Gemelli) | ? | ? | :black_square_button: | :mountain: | 
+| [Zucco di Valmana](Zucco-di-Valmana) | ? | ? | :black_square_button: | :mountain: | 
+| [Albergo Pequeno](Albergo-Pequeno) | ? | ? | :black_square_button: | :snowflake: | 
+
+
 ***
 
 ### Val d'Aosta
@@ -44,6 +54,9 @@
 |:---------- |:----------:|:---:|:---:|:------- | 
 | [Monte Glacier](Monte-Glacier) | ? | ? | :black_square_button: | :mountain: |  
 | [Punta Tre Vescovi](Punta-Tre-Vescovi) | ? | ? | :ballot_box_with_check: | :mountain: |  
+| [Rifugio Barbustel](Rifugio-Barbustel) | ? | ? | :ballot_box_with_check: | :mountain: |  
+| [Col du Lac Blanc](Col-du-Lac-Blanc) | ? | ? | :ballot_box_with_check: | :snowflake: |  
+| [Lago della Serva](Lago-della-Serva) | ? | ? | :ballot_box_with_check: | :snowflake: |  
 
 #### Zona [La Thuile](La-Thuile)
 
