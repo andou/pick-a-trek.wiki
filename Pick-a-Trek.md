@@ -114,6 +114,13 @@
 | [Monte Bagnolo](Monte-Bagnolo) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
 | [Monte Aiona](Monte-Aiona) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
 
+
+#### Zona [Beigua](Beigua)
+
+| Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
+|:---------- |:----------:|:---:|:---:|:------- | :---: |
+| [Monte Argentea](Monte-Argentea) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
+
 ## Legenda
 - Fatto
   - Fatto -> :ballot_box_with_check:
