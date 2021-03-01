@@ -12,7 +12,7 @@
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Pizzo Tambò](Pizzo-Tambo) | ? | ? | :black_square_button: | :mountain: |  :orange_book: | 
+| [Pizzo Tambò](Pizzo-Tambo) | ~700mt | EE | :black_square_button: | :mountain: |  :orange_book: | 
 
 #### Zona [Lecco](Lecco)
 
@@ -36,10 +36,10 @@
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Rifugio Parafulmen](Rifugio-Parafulmen) | ~800 | E | :black_square_button: | :mountain: :snowflake: | :orange_book: |
-| [Pizzo Formico da Barzizza](Pizzo-Formico-da-Barzizza) | ~800 | E | :black_square_button: | :mountain: :snowflake: | :orange_book: |
-| [Laghi Gemelli](Laghi-Gemelli) | ~800m | E | :black_square_button: | :mountain: | :orange_book: |
-| [Zucco di Valmana](Zucco-di-Valmana) | ? | ? | :black_square_button: | :mountain: | :orange_book: |
+| [Rifugio Parafulmen](Rifugio-Parafulmen) | ~800mt | E | :black_square_button: | :mountain: :snowflake: | :orange_book: |
+| [Pizzo Formico da Barzizza](Pizzo-Formico-da-Barzizza) | ~800mt | E | :black_square_button: | :mountain: :snowflake: | :orange_book: |
+| [Laghi Gemelli](Laghi-Gemelli) | ~800mt | E | :black_square_button: | :mountain: | :orange_book: |
+| [Zucco di Valmana](Zucco-di-Valmana) | 450mt | E | :black_square_button: | :mountain: | :orange_book: |
 | [Albergo Pequeno](Albergo-Pequeno) | ? | ? | :black_square_button: | :snowflake: | :closed_book: | 
 | [Da Schilpario a Campelli](Da-Schilpario-a-Campelli) | ? | ? | :black_square_button: | :snowflake: | :closed_book: | 
 
