@@ -1,0 +1,1 @@
+https://www.gulliver.it/itinerari/barbustel-rifugio-da-mont-blanc-per-il-col-du-lac-blanc/
