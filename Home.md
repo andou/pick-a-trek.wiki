@@ -5,7 +5,7 @@
 | Valmalenco | [Laghetti di Sassersa](Laghetti-di-Sassersa) | ? | E | :black_square_button: | :mountain: | 
 | Valmalenco | [Monte delle Forbici](Monte-delle-Forbici) | ? | E | :black_square_button: | :mountain: | 
 | Valmalenco | [Bivacco Sufrina](Bivacco-Sufrina) | ? | E | :black_square_button: | :mountain: | 
-
+| Spluga | [Pizzo Tambò](Pizzo-Tambo) | ? | E | :black_square_button: | :mountain: | 
 
 ## Legenda
 - Fatto
