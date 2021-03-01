@@ -2,46 +2,105 @@
 
 ### Lombardia
 
-| Zona | Escursione | Dislivello | CAT |Fatto|Tipologia|
-|:-----|:---------- |:----------:|:---:|:---:|:------- | 
-| [Valmalenco](Valmalenco) | [Laghetti di Sassersa](Laghetti-di-Sassersa) | ? | ? | :black_square_button: | :mountain: | 
-| [Valmalenco](Valmalenco) | [Monte delle Forbici](Monte-delle-Forbici) | ? | ? | :black_square_button: | :mountain: | 
-| [Valmalenco](Valmalenco) | [Bivacco Sufrina](Bivacco-Sufrina) | ? | ? | :black_square_button: | :mountain: | 
-| [Spluga](Spluga) | [Pizzo Tambò](Pizzo-Tambo) | ? | ? | :black_square_button: | :mountain: |  
-| [Lecco](Lecco) | [Monte Barro](Monte-Barro) | ? | ? | :black_square_button: | :mountain: | 
-| [Lecco](Lecco) | [Monte Due Mani](Monte-Due-Mani) | ? | ? | :black_square_button: | :mountain: | 
-| [Lecco](Lecco) | [Monte San Primo](Monte-San-Primo) | ? | ? | :ballot_box_with_check: | :mountain: | 
-| [Como](Lecco) | [Sasso San Martino](Sasso-San-Martino) | ? | ? | :black_square_button: | :mountain: | 
-| [Como](Lecco) | [Monte Bollettone](Monte-Bollettone) | ? | ? | :black_square_button: | :mountain: | 
-| [Como](Lecco) | [Cornizzolo](Cornizzolo) | ? | ? | :black_square_button: | :mountain: | 
-| [Como](Lecco) | [Monte Barzaghino](Monte-Barzaghino) | ? | ? | :black_square_button: | :mountain: | 
+#### Zona [Valmalenco](Valmalenco)
+
+| Escursione | Dislivello | CAT |Fatto|Tipologia|
+|:---------- |:----------:|:---:|:---:|:------- | 
+| [Laghetti di Sassersa](Laghetti-di-Sassersa) | ? | ? | :black_square_button: | :mountain: | 
+| [Monte delle Forbici](Monte-delle-Forbici) | ? | ? | :black_square_button: | :mountain: | 
+| [Bivacco Sufrina](Bivacco-Sufrina) | ? | ? | :black_square_button: | :mountain: | 
+
+#### Zona [Spluga](Spluga)
+
+| Escursione | Dislivello | CAT |Fatto|Tipologia|
+|:---------- |:----------:|:---:|:---:|:------- | 
+| [Pizzo Tambò](Pizzo-Tambo) | ? | ? | :black_square_button: | :mountain: |  
+
+#### Zona [Lecco](Lecco)
+
+
+| Escursione | Dislivello | CAT |Fatto|Tipologia|
+|:---------- |:----------:|:---:|:---:|:------- | 
+| [Monte Barro](Monte-Barro) | ? | ? | :black_square_button: | :mountain: | 
+| [Monte Due Mani](Monte-Due-Mani) | ? | ? | :black_square_button: | :mountain: | 
+| [Monte San Primo](Monte-San-Primo) | ? | ? | :ballot_box_with_check: | :mountain: | 
+
+#### Zona [Como](Como)
+
+| Escursione | Dislivello | CAT |Fatto|Tipologia|
+|:---------- |:----------:|:---:|:---:|:------- | 
+| [Sasso San Martino](Sasso-San-Martino) | ? | ? | :black_square_button: | :mountain: | 
+| [Monte Bollettone](Monte-Bollettone) | ? | ? | :black_square_button: | :mountain: | 
+| [Cornizzolo](Cornizzolo) | ? | ? | :black_square_button: | :mountain: | 
+| [Monte Barzaghino](Monte-Barzaghino) | ? | ? | :black_square_button: | :mountain: | 
+
+***
 
 ### Val d'Aosta
 
-| Zona | Escursione | Dislivello | CAT |Fatto|Tipologia|
-|:-----|:---------- |:----------:|:---:|:---:|:------- | 
-| [Val d'Aosta](Val-d'Aosta) | [Monte Glacier](Monte-Glacier) | ? | ? | :black_square_button: | :mountain: |  
-| [Val d'Aosta](Val-d'Aosta) | [Punta Fetita](Punta-Fetita) | ? | ? | :black_square_button: | :mountain: :snowflake: |  
-| [Val d'Aosta](Val-d'Aosta) | [Punta Tre Vescovi](Punta-Tre-Vescovi) | ? | ? | :ballot_box_with_check: | :mountain: |  
+#### Zona [Mont Avic](Mont-Avic)
+
+| Escursione | Dislivello | CAT |Fatto|Tipologia|
+|:---------- |:----------:|:---:|:---:|:------- | 
+| [Monte Glacier](Monte-Glacier) | ? | ? | :black_square_button: | :mountain: |  
+| [Punta Tre Vescovi](Punta-Tre-Vescovi) | ? | ? | :ballot_box_with_check: | :mountain: |  
+
+#### Zona [La Thuile](La-Thuile)
+
+| Escursione | Dislivello | CAT |Fatto|Tipologia|
+|:---------- |:----------:|:---:|:---:|:------- | 
+| [Punta Fetita](Punta-Fetita) | ? | ? | :black_square_button: | :mountain: :snowflake: |  
+
+***
 
 ### Piemonte
 
-| Zona | Escursione | Dislivello | CAT |Fatto|Tipologia|
-|:-----|:---------- |:----------:|:---:|:---:|:------- | 
-| [Valsesia](Valsesia) | [Pizzo Tracciora](Pizzo-Tracciora) | ? | ? | :black_square_button: | :mountain: | 
-| [Sempione](Sempione) | [Irgilihorn](Irgilihorn) | ? | ? | :black_square_button: | :mountain: | 
-| [Biellese](Biellese) | [Rifugio Rivetti](Rifugio-Rivetti) | ? | ? | :black_square_button: | :mountain: | 
-| [Val Formazza](Val-Formazza) | [Laghi di Boden](Laghi-di-Boden) | ? | ? | :black_square_button: | :mountain: | 
-| [Canavese](Canavese) | [Monte Lion da Fondo](Monte-Lion-da-Fondo) | ? | ? | :ballot_box_with_check: | :mountain: | 
-| [Canavese](Canavese) | [Cima Mares da Alpette](Cima-Mares-da-Alpette) | ? | ? | :black_square_button: | :mountain: | 
-| [Canavese](Canavese) | [La Cialma da Locanan](La-Cialma-da-Locana) | ? | ? | :black_square_button: | :mountain: | 
+#### Zona [Valsesia](Valsesia)
+
+| Escursione | Dislivello | CAT |Fatto|Tipologia|
+|:---------- |:----------:|:---:|:---:|:------- | 
+| [Pizzo Tracciora](Pizzo-Tracciora) | ? | ? | :black_square_button: | :mountain: | 
+
+
+#### Zona [Sempione](Sempione)
+
+| Escursione | Dislivello | CAT |Fatto|Tipologia|
+|:---------- |:----------:|:---:|:---:|:------- | 
+| [Irgilihorn](Irgilihorn) | ? | ? | :black_square_button: | :mountain: | 
+
+
+#### Zona [Biellese](Biellese)
+
+| Escursione | Dislivello | CAT |Fatto|Tipologia|
+|:---------- |:----------:|:---:|:---:|:------- | 
+| [Rifugio Rivetti](Rifugio-Rivetti) | ? | ? | :black_square_button: | :mountain: | 
+
+
+#### Zona [Val Formazza](Val-Formazza)
+
+| Escursione | Dislivello | CAT |Fatto|Tipologia|
+|:---------- |:----------:|:---:|:---:|:------- | 
+| [Laghi di Boden](Laghi-di-Boden) | ? | ? | :black_square_button: | :mountain: | 
+
+
+#### Zona [Canavese](Canavese)
+
+| Escursione | Dislivello | CAT |Fatto|Tipologia|
+|:---------- |:----------:|:---:|:---:|:------- | 
+| [Monte Lion da Fondo](Monte-Lion-da-Fondo) | ? | ? | :ballot_box_with_check: | :mountain: | 
+| [Cima Mares da Alpette](Cima-Mares-da-Alpette) | ? | ? | :black_square_button: | :mountain: | 
+| [La Cialma da Locanan](La-Cialma-da-Locana) | ? | ? | :black_square_button: | :mountain: | 
+
+***
 
 ### Liguria
 
-| Zona | Escursione | Dislivello | CAT |Fatto|Tipologia|
-|:-----|:---------- |:----------:|:---:|:---:|:------- | 
-| [Antola](Antola) | [Monte Bagnolo](Monte-Bagnolo) | ? | ? | :black_square_button: | :mountain: | 
-| [Antola](Antola) | [Monte Aiona](Monte-Aiona) | ? | ? | :black_square_button: | :mountain: | 
+#### Zona [Antola](Antola)
+
+| Escursione | Dislivello | CAT |Fatto|Tipologia|
+|:---------- |:----------:|:---:|:---:|:------- | 
+| [Monte Bagnolo](Monte-Bagnolo) | ? | ? | :black_square_button: | :mountain: | 
+| [Monte Aiona](Monte-Aiona) | ? | ? | :black_square_button: | :mountain: | 
 
 ## Legenda
 - Fatto
