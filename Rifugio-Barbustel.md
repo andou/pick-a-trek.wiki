@@ -1,0 +1,1 @@
+https://www.lovevda.it/it/banca-dati/22/rifugi-alpini/champdepraz/barbustel-lac-blanc/3713
