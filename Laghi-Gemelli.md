@@ -6,3 +6,4 @@
 |**Dislivello** | ~800m |
 |**Difficoltà** | E |
 |**Partenza**   | [Carona](https://tinyurl.com/y77weath) |
+|**Traccia**    | [211.gpx](http://geoportale.caibergamo.it/downloadgpx/211) |
