@@ -2,8 +2,9 @@
 
 |:mountain: :hiking_boot: :mountain: :hiking_boot: |   |
 |:--------------|:--|
-|**Descrizione Alt 1**| [Cornizzolo, da Canzo](https://it.wikiloc.com/percorsi-escursionismo/tirata-pomeridiana-sul-cornizzolo-da-gajum-51227995 ) |
-|**Descrizione Alt 1**| [Cornizzolo da Canzo](https://www.saliinvetta.com/trekking/italia/lombardia/rifugio-marisa-consigliere/2393-monte-cornizzolo-da-canzo-co-loc-fonti-gajum) |
+|**Descrizione**| [Cornizzolo, Wikiloc](https://it.wikiloc.com/percorsi-escursionismo/tirata-pomeridiana-sul-cornizzolo-da-gajum-51227995 ) |
+|**Descrizione Alt 1**| [Cornizzolo, Sali in vetta](https://www.saliinvetta.com/trekking/italia/lombardia/rifugio-marisa-consigliere/2393-monte-cornizzolo-da-canzo-co-loc-fonti-gajum) |
+|**Descrizione Alt 2**| [Cornizzolo, Hikr](https://www.hikr.org/tour/post72412.html) |
 |**Dislivello** | ~750 mt |
 |**Difficoltà** | E |
 |**Partenza**   | [Gajum / Canzo](https://tinyurl.com/ycdz7kzs) |
