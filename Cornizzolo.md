@@ -1,3 +1,10 @@
-Cornizzolo, da Canzo: 700 m, 3h A+R; 
-percorso: https://it.wikiloc.com/percorsi-escursionismo/tirata-pomeridiana-sul-cornizzolo-da-gajum-51227995 
-come arrivare: (1h 20'): https://bit.ly/3jSN8dB 
+[![](https://img.shields.io/badge/%3C-BACK-ebce81?style=for-the-badge)](Pick-a-Trek)
+
+|:mountain: :hiking_boot: :mountain: :hiking_boot: |   |
+|:--------------|:--|
+|**Descrizione Alt 1**| [Cornizzolo, da Canzo](percorso: https://it.wikiloc.com/percorsi-escursionismo/tirata-pomeridiana-sul-cornizzolo-da-gajum-51227995 ) |
+|**Descrizione Alt 1**| [Cornizzolo da Canzo](https://www.saliinvetta.com/trekking/italia/lombardia/rifugio-marisa-consigliere/2393-monte-cornizzolo-da-canzo-co-loc-fonti-gajum) |
+|**Dislivello** | ~750 mt |
+|**Difficoltà** | E |
+|**Partenza**   | [Gajum / Canzo](https://tinyurl.com/ycdz7kzs) |
+|**Traccia**    | [gps18423.kml](https://f.hikr.org/files/gps18423.kml) |
