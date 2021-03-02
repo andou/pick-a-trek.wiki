@@ -20,7 +20,7 @@
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
 | [Monte Barro](Monte-Barro) | ? | ? | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 | [Monte Due Mani](Monte-Due-Mani) | ? | ? | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
-| [Monte San Primo](Monte-San-Primo) | ? | ? | :ballot_box_with_check: | :mountain: | :closed_book: | 
+| [Monte San Primo](Monte-San-Primo) | ? | ? | :ballot_box_with_check: | :mountain: | :orange_book: :parking: | 
 
 #### Zona [Como](Como)
 
