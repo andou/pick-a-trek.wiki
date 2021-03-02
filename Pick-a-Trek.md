@@ -26,7 +26,7 @@
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Sasso San Martino](Sasso-San-Martino) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
+| [Sasso San Martino](Sasso-San-Martino) | ~850mt | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 | [Monte Bollettone](Monte-Bollettone) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
 | [Cornizzolo](Cornizzolo) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
 | [Monte Barzaghino](Monte-Barzaghino) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
