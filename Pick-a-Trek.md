@@ -18,9 +18,9 @@
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Monte Barro](Monte-Barro) | ? | ? | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
-| [Monte Due Mani](Monte-Due-Mani) | ? | ? | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
-| [Monte San Primo](Monte-San-Primo) | ? | ? | :ballot_box_with_check: | :mountain: | :orange_book: :parking: | 
+| [Monte Barro](Monte-Barro) | ~600m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
+| [Monte Due Mani](Monte-Due-Mani) | ~550m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
+| [Monte San Primo](Monte-San-Primo) | ~600m | E | :ballot_box_with_check: | :mountain: | :orange_book: :parking: | 
 
 #### Zona [Como](Como)
 
