@@ -119,7 +119,8 @@
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Monte Argentea](Monte-Argentea) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
+| [Monte Argentea](Monte-Argentea) | ~1000mt | EE | :black_square_button: | :mountain: | :orange_book: | 
+| [Monte Dente da Campo Ligure](Monte Dente da Campo Ligure) | ~800mt | EE | :black_square_button: | :mountain: | :orange_book: | 
 
 ## Legenda
 - Fatto
