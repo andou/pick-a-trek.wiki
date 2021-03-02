@@ -28,7 +28,7 @@
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
 | [Sasso San Martino](Sasso-San-Martino) | ~850mt | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 | [Monte Bollettone](Monte-Bollettone) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
-| [Cornizzolo](Cornizzolo) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
+| [Cornizzolo](Cornizzolo) | ? | ? | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 | [Monte Barzaghino](Monte-Barzaghino) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
 | [Rifugio Venini](Rifugio-Venini) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
 
