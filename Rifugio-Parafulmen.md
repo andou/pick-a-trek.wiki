@@ -6,5 +6,5 @@
 |**Dislivello** | ~700 mt |
 |**Difficoltà** | E |
 |**Partenza**   | [Valle Groaro](https://tinyurl.com/ycwrgojz) |
-|**Traccia**    | [https://www.valseriana.eu/wp-content/uploads/2016/04/parafulmine_04a.gpx](https://www.valseriana.eu/wp-content/uploads/2016/04/parafulmine_04a.gpx) |
+|**Traccia**    | [parafulmine_04a.gpx](https://www.valseriana.eu/wp-content/uploads/2016/04/parafulmine_04a.gpx) |
 
