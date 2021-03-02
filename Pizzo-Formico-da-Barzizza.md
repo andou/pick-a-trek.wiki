@@ -6,3 +6,4 @@
 |**Dislivello** | ~800 mt |
 |**Difficoltà** | E |
 |**Partenza**   | [Valle Groaro](https://tinyurl.com/ycwrgojz) |
+|**Traccia**    | [549.gpx](http://geoportale.caibergamo.it/downloadgpx/549) |
