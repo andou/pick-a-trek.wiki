@@ -36,8 +36,8 @@
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Rifugio Parafulmen](Rifugio-Parafulmen) | ~800mt | E | :black_square_button: | :mountain: :snowflake: | :orange_book: :dart::parking: |
-| [Pizzo Formico da Barzizza](Pizzo-Formico-da-Barzizza) | ~800mt | E | :black_square_button: | :mountain: :snowflake: | :orange_book: :dart::parking: |
+| [Rifugio Parafulmen](Rifugio-Parafulmen) | ~800mt | E | :black_square_button: | :mountain: :snowflake: | :orange_book: :dart: :parking: |
+| [Pizzo Formico da Barzizza](Pizzo-Formico-da-Barzizza) | ~800mt | E | :black_square_button: | :mountain: :snowflake: | :orange_book: :dart: :parking: |
 | [Laghi Gemelli](Laghi-Gemelli) | ~800mt | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking:|
 | [Zucco di Valmana](Zucco-di-Valmana) | 450mt | E | :black_square_button: | :mountain: | :orange_book: |
 | [Albergo Pequeno](Albergo-Pequeno) | ? | ? | :black_square_button: | :snowflake: | :closed_book: | 
