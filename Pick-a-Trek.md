@@ -36,7 +36,7 @@
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Rifugio Parafulmen](Rifugio-Parafulmen) | ~800mt | E | :black_square_button: | :mountain: :snowflake: | :orange_book: |
+| [Rifugio Parafulmen](Rifugio-Parafulmen) | ~800mt | E | :black_square_button: | :mountain: :snowflake: | :orange_book: :dart: |
 | [Pizzo Formico da Barzizza](Pizzo-Formico-da-Barzizza) | ~800mt | E | :black_square_button: | :mountain: :snowflake: | :orange_book: |
 | [Laghi Gemelli](Laghi-Gemelli) | ~800mt | E | :black_square_button: | :mountain: | :orange_book: |
 | [Zucco di Valmana](Zucco-di-Valmana) | 450mt | E | :black_square_button: | :mountain: | :orange_book: |
@@ -123,6 +123,10 @@
 | [Monte Dente da Campo Ligure](Monte-Dente-da-Campo-Ligure) | ~800mt | EE | :black_square_button: | :mountain: | :orange_book: | 
 
 ## Legenda
+- Qualità
+  - :closed_book: Pagina da completare / bozza
+  - :orange_book: Pagina con template
+  - :dart: Traccia GPS
 - Fatto
   - Fatto -> :ballot_box_with_check:
   - Da fare -> :black_square_button:
