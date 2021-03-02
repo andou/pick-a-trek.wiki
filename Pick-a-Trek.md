@@ -5,7 +5,7 @@
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
 | [Laghetti di Sassersa](Laghetti-di-Sassersa) | 1000mt | E | :black_square_button: | :mountain: | :orange_book: | 
-| [Monte delle Forbici](Monte-delle-Forbici) | 1000mt | E | :black_square_button: | :mountain: | :orange_book: | 
+| [Monte delle Forbici](Monte-delle-Forbici) | 1000mt | E | :black_square_button: | :mountain: | :orange_book: :parking: | 
 | [Bivacco Sufrina](Bivacco-Sufrina) | ~1100mt | E | :black_square_button: | :mountain: | :orange_book: | 
 
 #### Zona [Spluga](Spluga)
