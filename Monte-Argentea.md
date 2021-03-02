@@ -6,3 +6,4 @@
 |**Dislivello** | ~1000 mt |
 |**Difficoltà** | EE |
 |**Partenza**   | [Arenzano](https://tinyurl.com/ybqtwmry) |
+|**Traccia**    | [PRBEI_4149.gpx](http://www.parcobeigua.it/gpx/PRBEI_4149.gpx) |
