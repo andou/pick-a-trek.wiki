@@ -37,7 +37,7 @@
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
 | [Rifugio Parafulmen](Rifugio-Parafulmen) | ~800mt | E | :black_square_button: | :mountain: :snowflake: | :orange_book: :dart: |
-| [Pizzo Formico da Barzizza](Pizzo-Formico-da-Barzizza) | ~800mt | E | :black_square_button: | :mountain: :snowflake: | :orange_book: |
+| [Pizzo Formico da Barzizza](Pizzo-Formico-da-Barzizza) | ~800mt | E | :black_square_button: | :mountain: :snowflake: | :orange_book: :dart: |
 | [Laghi Gemelli](Laghi-Gemelli) | ~800mt | E | :black_square_button: | :mountain: | :orange_book: |
 | [Zucco di Valmana](Zucco-di-Valmana) | 450mt | E | :black_square_button: | :mountain: | :orange_book: |
 | [Albergo Pequeno](Albergo-Pequeno) | ? | ? | :black_square_button: | :snowflake: | :closed_book: | 
@@ -119,8 +119,8 @@
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Monte Argentea](Monte-Argentea) | ~1000mt | EE | :black_square_button: | :mountain: | :orange_book: | 
-| [Monte Dente da Campo Ligure](Monte-Dente-da-Campo-Ligure) | ~800mt | EE | :black_square_button: | :mountain: | :orange_book: | 
+| [Monte Argentea](Monte-Argentea) | ~1000mt | EE | :black_square_button: | :mountain: | :orange_book: :dart:| 
+| [Monte Dente da Campo Ligure](Monte-Dente-da-Campo-Ligure) | ~800mt | EE | :black_square_button: | :mountain: | :orange_book: :dart:| 
 
 ## Legenda
 - Qualità
