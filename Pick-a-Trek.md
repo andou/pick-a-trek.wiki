@@ -71,7 +71,7 @@
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Pizzo Tracciora](Pizzo-Tracciora) | ? | ? | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
+| [Pizzo Tracciora](Pizzo-Tracciora) | ~110mt | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 
 
 #### Zona [Sempione](Sempione)
