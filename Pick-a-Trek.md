@@ -122,6 +122,12 @@
 | [Monte Argentea](Monte-Argentea) | ~1000mt | EE | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 | [Monte Dente da Campo Ligure](Monte-Dente-da-Campo-Ligure) | ~800mt | EE | :black_square_button: | :mountain: | :orange_book: :dart:| 
 
+#### Zona [Chiavarese / Cinque Terre](Chiavarese-/-Cinque-Terre)
+
+| Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
+|:---------- |:----------:|:---:|:---:|:------- | :---: |
+| [Monte Zatta](Monte-Zatta) | ~800mt | EE | :black_square_button: | :mountain: | :orange_book: :parking: | 
+
 ## Legenda
 - Qualità
   - :closed_book: Pagina da completare / bozza
