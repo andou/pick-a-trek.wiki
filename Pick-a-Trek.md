@@ -12,7 +12,7 @@
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Pizzo Tambò](Pizzo-Tambo) | ~700mt | EE | :black_square_button: | :mountain: |  :orange_book: | 
+| [Pizzo Tambò](Pizzo-Tambo) | ~700mt | EE | :black_square_button: | :mountain: |  :orange_book: :parking: | 
 
 #### Zona [Lecco](Lecco)
 
