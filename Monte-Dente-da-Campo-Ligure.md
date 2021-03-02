@@ -6,3 +6,4 @@
 |**Dislivello** | ~800 mt |
 |**Difficoltà** | EE |
 |**Partenza**   | [Campo Ligure](https://tinyurl.com/ybbfb6uw) |
+|**Traccia**    | [PRBEI_4157.gpx](http://www.parcobeigua.it/gpx/PRBEI_4157.gpx) |
