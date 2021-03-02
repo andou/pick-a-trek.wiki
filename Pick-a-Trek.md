@@ -18,7 +18,7 @@
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Monte Barro](Monte-Barro) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
+| [Monte Barro](Monte-Barro) | ? | ? | :black_square_button: | :mountain: | :closed_book: :dart: :parking: | 
 | [Monte Due Mani](Monte-Due-Mani) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
 | [Monte San Primo](Monte-San-Primo) | ? | ? | :ballot_box_with_check: | :mountain: | :closed_book: | 
 
@@ -127,6 +127,7 @@
   - :closed_book: Pagina da completare / bozza
   - :orange_book: Pagina con template
   - :dart: Traccia GPS
+  - :parking: Link al parcheggio 
 - Fatto
   - Fatto -> :ballot_box_with_check:
   - Da fare -> :black_square_button:
