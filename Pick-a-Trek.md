@@ -38,6 +38,7 @@
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
 | [Rifugio Parafulmen](Rifugio-Parafulmen) | ~800mt | E | :black_square_button: | :mountain: :snowflake: | :orange_book: :dart: :parking: |
 | [Pizzo Formico da Barzizza](Pizzo-Formico-da-Barzizza) | ~800mt | E | :black_square_button: | :mountain: :snowflake: | :orange_book: :dart: :parking: |
+| [Pizzo dei Tre Signori da Ornica](Pizzo dei Tre Signori da Ornica) | ~1500mt | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: |
 | [Laghi Gemelli](Laghi-Gemelli) | ~800mt | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking:|
 | [Zucco di Valmana](Zucco-di-Valmana) | 450mt | E | :black_square_button: | :mountain: | :orange_book: |
 | [Albergo Pequeno](Albergo-Pequeno) | ~150mt | T | :black_square_button: | :snowflake: | :orange_book: :parking: | 
