@@ -73,7 +73,7 @@
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Irgilihorn](Irgilihorn) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
+| [Irgilihorn](Irgilihorn) | ~1000m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 
 
 #### Zona [Biellese](Biellese)
@@ -94,8 +94,8 @@
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: | 
-| [Cima Mares da Alpette](Cima-Mares-da-Alpette) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
-| [La Cialma da Locanan](La-Cialma-da-Locana) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
+| [Cima Mares da Alpette](Cima-Mares-da-Alpette) | 650m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
+| [La Cialma da Locanan](La-Cialma-da-Locana) | ~800m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 
 ***
 
@@ -105,8 +105,8 @@
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Monte Bagnolo](Monte-Bagnolo) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
-| [Monte Aiona](Monte-Aiona) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
+| [Monte Bagnolo](Monte-Bagnolo) | ? | ? | :black_square_button: | :mountain: | :orange_book: | 
+| [Monte Aiona](Monte-Aiona) | ? | ? | :black_square_button: | :mountain: | :orange_book: | 
 
 
 #### Zona [Beigua](Beigua)
