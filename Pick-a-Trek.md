@@ -20,17 +20,16 @@
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
 | [Monte Barro](Monte-Barro) | ~600m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 | [Monte Due Mani](Monte-Due-Mani) | ~550m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
-| [Monte San Primo](Monte-San-Primo) | ~600m | E | :ballot_box_with_check: | :mountain: | :orange_book: :parking: | 
 
 #### Zona [Como](Como)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
 | [Sasso San Martino](Sasso-San-Martino) | ~850mt | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
-| [Monte Bollettone](Monte-Bollettone) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
-| [Cornizzolo](Cornizzolo) | ? | ? | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
-| [Monte Barzaghino](Monte-Barzaghino) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
-| [Rifugio Venini](Rifugio-Venini) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
+| [Monte Bollettone](Monte-Bollettone) | ~800mt | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
+| [Cornizzolo](Cornizzolo) | ~750 mt | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
+| [Monte Barzaghino](Monte-Barzaghino) | ~1000m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
+| [Rifugio Venini](Rifugio-Venini) | 700m | E | :black_square_button: | :mountain: | :orange_book: :parking: | 
 
 #### Zona [Bergamasca](Bergamasca)
 
@@ -40,8 +39,8 @@
 | [Pizzo Formico da Barzizza](Pizzo-Formico-da-Barzizza) | ~800mt | E | :black_square_button: | :mountain: :snowflake: | :orange_book: :dart: :parking: |
 | [Laghi Gemelli](Laghi-Gemelli) | ~800mt | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking:|
 | [Zucco di Valmana](Zucco-di-Valmana) | 450mt | E | :black_square_button: | :mountain: | :orange_book: |
-| [Albergo Pequeno](Albergo-Pequeno) | ? | ? | :black_square_button: | :snowflake: | :closed_book: | 
-| [Da Schilpario a Campelli](Da-Schilpario-a-Campelli) | ? | ? | :black_square_button: | :snowflake: | :closed_book: | 
+| [Albergo Pequeno](Albergo-Pequeno) | ~150mt | T | :black_square_button: | :snowflake: | :orange_book: :parking: | 
+| [Da Schilpario a Campelli](Da-Schilpario-a-Campelli) | 550m | E | :black_square_button: | :snowflake: | :orange_book: :parking: | 
 
 ***
 
@@ -51,17 +50,13 @@
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Monte Glacier](Monte-Glacier) | ? | ? | :black_square_button: | :mountain: |  :closed_book: | 
-| [Punta Tre Vescovi](Punta-Tre-Vescovi) | ? | ? | :ballot_box_with_check: | :mountain: |  :closed_book: | 
-| [Rifugio Barbustel](Rifugio-Barbustel) | ? | ? | :ballot_box_with_check: | :mountain: |  :closed_book: | 
-| [Col du Lac Blanc](Col-du-Lac-Blanc) | ? | ? | :ballot_box_with_check: | :snowflake: |  :closed_book: | 
-| [Lago della Serva](Lago-della-Serva) | ? | ? | :ballot_box_with_check: | :snowflake: |  :closed_book: | 
+| [Monte Glacier](Monte-Glacier) | ~1000m | EE | :black_square_button: | :mountain: |  :orange_book: :dart: :parking: | 
 
 #### Zona [La Thuile](La-Thuile)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Punta Fetita](Punta-Fetita) | ? | ? | :black_square_button: | :mountain: :snowflake: |  :closed_book: | 
+| [Punta Fetita](Punta-Fetita) | 1000m | EE | :black_square_button: | :mountain: :snowflake: |  :orange_book: :dart: :parking: | 
 
 ***
 
@@ -85,21 +80,20 @@
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Rifugio Rivetti](Rifugio-Rivetti) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
+| [Rifugio Rivetti](Rifugio-Rivetti) | ~1100m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 
 
 #### Zona [Val Formazza](Val-Formazza)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Laghi di Boden](Laghi-di-Boden) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
+| [Laghi di Boden](Laghi-di-Boden) | ~950m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 
 
 #### Zona [Canavese](Canavese)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
-|:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Monte Lion da Fondo](Monte-Lion-da-Fondo) | ? | ? | :ballot_box_with_check: | :mountain: | :closed_book: | 
+|:---------- |:----------:|:---:|:---:|:------- | :---: | 
 | [Cima Mares da Alpette](Cima-Mares-da-Alpette) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
 | [La Cialma da Locanan](La-Cialma-da-Locana) | ? | ? | :black_square_button: | :mountain: | :closed_book: | 
 
