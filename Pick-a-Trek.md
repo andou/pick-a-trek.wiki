@@ -8,20 +8,20 @@
 | [Monte delle Forbici](Monte-delle-Forbici) | 1000mt | E | :black_square_button: | :mountain: | :orange_book: :parking: | 
 | [Bivacco Sufrina](Bivacco-Sufrina) | ~1100mt | E | :black_square_button: | :mountain: | :orange_book: | 
 
-#### Zona [Spluga](Spluga)
+#### Zona [Spluga](#)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
 | [Pizzo Tambò](Pizzo-Tambo) | ~700mt | EE | :black_square_button: | :mountain: |  :orange_book: :parking: | 
 
-#### Zona [Lecco](Lecco)
+#### Zona [Lecco](#)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
 | [Monte Barro](Monte-Barro) | ~600m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 | [Monte Due Mani](Monte-Due-Mani) | ~550m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 
-#### Zona [Como](Como)
+#### Zona [Como](#)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
@@ -31,7 +31,7 @@
 | [Monte Barzaghino](Monte-Barzaghino) | ~1000m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 | [Rifugio Venini](Rifugio-Venini) | 700m | E | :black_square_button: | :mountain: | :orange_book: :parking: | 
 
-#### Zona [Bergamasca](Bergamasca)
+#### Zona [Bergamasca](#)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
@@ -46,13 +46,13 @@
 
 ### Val d'Aosta
 
-#### Zona [Mont Avic](Mont-Avic)
+#### Zona [Mont Avic](#)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
 | [Monte Glacier](Monte-Glacier) | ~1000m | EE | :black_square_button: | :mountain: |  :orange_book: :dart: :parking: | 
 
-#### Zona [La Thuile](La-Thuile)
+#### Zona [La Thuile](#)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
@@ -62,35 +62,35 @@
 
 ### Piemonte
 
-#### Zona [Valsesia](Valsesia)
+#### Zona [Valsesia](#)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
 | [Pizzo Tracciora](Pizzo-Tracciora) | ~110mt | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 
 
-#### Zona [Sempione](Sempione)
+#### Zona [Sempione](#)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
 | [Irgilihorn](Irgilihorn) | ~1000m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 
 
-#### Zona [Biellese](Biellese)
+#### Zona [Biellese](#)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
 | [Rifugio Rivetti](Rifugio-Rivetti) | ~1100m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 
 
-#### Zona [Val Formazza](Val-Formazza)
+#### Zona [Val Formazza](#)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
 | [Laghi di Boden](Laghi-di-Boden) | ~950m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 
 
-#### Zona [Canavese](Canavese)
+#### Zona [Canavese](#)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: | 
@@ -101,7 +101,7 @@
 
 ### Liguria
 
-#### Zona [Antola](Antola)
+#### Zona [Antola](#)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
@@ -109,14 +109,14 @@
 | [Monte Aiona](Monte-Aiona) | misto | misto | :black_square_button: | :mountain: | :orange_book: | 
 
 
-#### Zona [Beigua](Beigua)
+#### Zona [Beigua](#)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
 | [Monte Argentea](Monte-Argentea) | ~1000mt | EE | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 | [Monte Dente da Campo Ligure](Monte-Dente-da-Campo-Ligure) | ~800mt | EE | :black_square_button: | :mountain: | :orange_book: :dart:| 
 
-#### Zona [Chiavarese / Cinque Terre](Chiavarese-/-Cinque-Terre)
+#### Zona [Chiavarese / Cinque Terre](#)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
