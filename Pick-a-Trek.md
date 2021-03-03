@@ -20,6 +20,7 @@
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
 | [Monte Barro](Monte-Barro) | ~600m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 | [Monte Due Mani](Monte-Due-Mani) | ~550m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
+| [Monte Resegone](Monte-Resegone) | ~800m / ~1300m | EE | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 
 #### Zona [Como](#)
 
