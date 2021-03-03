@@ -105,8 +105,8 @@
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
-| [Monte Bagnolo](Monte-Bagnolo) | ? | ? | :black_square_button: | :mountain: | :orange_book: | 
-| [Monte Aiona](Monte-Aiona) | ? | ? | :black_square_button: | :mountain: | :orange_book: | 
+| [Monte Bagnolo](Monte-Bagnolo) | 750m | E | :black_square_button: | :mountain: | :orange_book: | 
+| [Monte Aiona](Monte-Aiona) | misto | misto | :black_square_button: | :mountain: | :orange_book: | 
 
 
 #### Zona [Beigua](Beigua)
