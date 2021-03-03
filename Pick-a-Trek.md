@@ -90,6 +90,7 @@
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
 | [Laghi di Boden](Laghi-di-Boden) | ~950m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
+| [Laghi di Pippo](Laghi-di-Pippo) | ~950m | E | :black_square_button: | :mountain: | :orange_book: :dart: :parking: | 
 
 
 #### Zona [Canavese](#)
