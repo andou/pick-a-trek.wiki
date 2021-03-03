@@ -1,6 +1,6 @@
 ### Lombardia
 
-#### Zona [Valmalenco](Valmalenco)
+#### Zona [Valmalenco](#)
 
 | Escursione | Dislivello | CAT |Fatto|Tipologia|Qualità|
 |:---------- |:----------:|:---:|:---:|:------- | :---: |
